@@ -35,6 +35,10 @@ random_numbers5 <- readRDS(
 random_numbers4 <- readRDS(
   here::here("output/random_numbers4.rds")
 )
+
+random_numbers5 <- readRDS(
+  here::here("output/random_numbers5.rds")
+)
 ```
 
 # Random numbers 1
@@ -65,7 +69,7 @@ hist(random_numbers3)
 hist(random_numbers4)
 ```
 
-#Random Numbers 5
+# Random numbers 5
 
 ```{r, random-numbers5-histogram}
 #| fig.cap = "Fifth set of random numbers"

@@ -34,7 +34,7 @@ saveRDS(
   file = here::here("output", "random_numbers4.rds")
 )
 
-set.seed(5) 
+set.seed(5)
 random_numbers5 <- rgeom(100, 0.25)
 
 saveRDS(
